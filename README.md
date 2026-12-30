@@ -114,4 +114,4 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ---
 
-Built by [Alicia Goh](https://github.com/EF361)
+Built by [Jiro](https://github.com/EF361)
